@@ -1,5 +1,5 @@
 import pytest
-from desconto import calcular_desconto
+from desconto.desconto import calcular_desconto
 
 @pytest.mark.parametrize("valor_total, desconto, esperado",
                          [
@@ -9,5 +9,5 @@ from desconto import calcular_desconto
                              [0, 10, 0.00]
                          ])
 
-def test_boletim_happy_patch(valor_total, desconto, esperado):
+def test_desconto_happy_patch(valor_total, desconto, esperado):
     assert calcular_desconto(valor_total, desconto) == esperado
